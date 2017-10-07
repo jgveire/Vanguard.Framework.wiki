@@ -1,0 +1,1 @@
+A lot of code inside the Vanguard Framework are based on blog posts, Stackoverflow, Microsoft documentation and books. Here you can find a list of references to that information. 
