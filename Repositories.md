@@ -14,5 +14,6 @@ IReadRepository<Car> carRepository = new ReadRepository<Car>(new ExampleDbContex
 The normal repository also makes use of the Entity Framework to write to the database and retrieve data from the database. 
 
 ``` csharp
-// Note that repositories should be injected and not created manually.IRepository<Car> carRepository = new Repository<Car>(new ExampleDbContext());
+// Note that repositories should be injected and not created manually.
+IRepository<Car> carRepository = new Repository<Car>(new ExampleDbContext());
 ```
