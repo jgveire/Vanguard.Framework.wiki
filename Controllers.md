@@ -14,5 +14,5 @@ public class ExampleController : ControllerBase
 
 ```
 
-### CrudController
+## CrudController
 The CRUD controller makes it possible to do basic CRUD operations on a table while not exposing your data layer to your service layer. This is done by making use of the CQRS design pattern.
