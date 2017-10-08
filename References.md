@@ -1,4 +1,4 @@
-A lot of code inside the Vanguard Framework are based on blog posts, Stackoverflow, Microsoft documentation and books. Here you can find a list of references to that information. 
+A lot of code inside the Vanguard Framework are based on blog posts, Stack Overflow, Microsoft documentation and books. Here you can find a list of references to that information. 
 
 ### eBooks
 * [Web Applications with ASP.NET (Microsoft)](https://www.microsoft.com/net/learn/architecture)
