@@ -60,9 +60,9 @@ builder.RegisterType<ExampleContext>().As<DbContext>();
 ```
 
 ``` csharp
-// Register the CRUD command and query handlers for the car model and the car database entity.
-// We don't use the car database entity directly because we don't want the service layer to
-// have access to the data layer.
+// Register the CRUD command and query handlers for the car model and the car 
+// database entity. We don't use the car database entity directly because we 
+// don't want the service layer to have access to the data layer.
 builder.RegisterType<GetQueryHandler<CarModel, Car>>()
 	.As<IQueryHandler<CarModel, GetQuery<CarModel>>>();
 builder.RegisterType<CountQueryHandler<CarModel, Car>>()
