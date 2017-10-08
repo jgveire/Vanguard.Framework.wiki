@@ -78,7 +78,7 @@ builder.RegisterType<UpdateCommandHandler<CarModel, Car>>()
 	.As<ICommandHandler<UpdateCommand<CarModel>>>();
 ```
 
-Setting up dependency injection for a CRUD controller is a lot of work. Fortunately you only have to do the first part once for your application. The second part you have to do for every controller. This is still a lot of work but you can simplify this process by creating an extension method.
+Setting up dependency injection for a CRUD controller is a lot of work. Fortunately you only have to do the first part once for your application. The second part you have to do for every CRUD controller. This is still a lot of work but you can simplify this process by creating an extension method.
 
 ``` csharp
 /// <summary>
