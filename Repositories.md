@@ -6,6 +6,7 @@ The Vanguard Framework support two kinds of repositories; the read repository an
 The read repository makes use of the Entity Framework to retrieve data from the database. In the read repository all overhead is kept to a minimum by turning of the tracking functionality.
 
 ``` csharp
+// Note that repositories should be injected and not created manually.
 IReadRepository<Car> carRepository = new ReadRepository<Car>(new ExampleDbContext());
 ```
 
@@ -13,5 +14,5 @@ IReadRepository<Car> carRepository = new ReadRepository<Car>(new ExampleDbContex
 The normal repository also makes use of the Entity Framework to write to the database and retrieve data from the database. 
 
 ``` csharp
-IRepository<Car> carRepository = new Repository<Car>(new ExampleDbContext());
+// Note that repositories should be injected and not created manually.IRepository<Car> carRepository = new Repository<Car>(new ExampleDbContext());
 ```
