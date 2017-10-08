@@ -126,7 +126,9 @@ public class Mapper : IMapper
         return AutoMapper.Mapper.Map<TDestination>(source);
     }
 
-    public TDestination Map<TSource, TDestination>(TSource source, TDestination destination)
+    public TDestination Map<TSource, TDestination>(
+        TSource source,
+        TDestination destination)
     {
         return AutoMapper.Mapper.Map(source, destination);
     }
