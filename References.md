@@ -1,1 +1,11 @@
 A lot of code inside the Vanguard Framework are based on blog posts, Stackoverflow, Microsoft documentation and books. Here you can find a list of references to that information. 
+
+### eBooks
+* [Web Applications with ASP.NET (Microsoft)](https://www.microsoft.com/net/learn/architecture)
+
+### Repository Pattern
+* [Implementing a Generic Repository (Microsoft)](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application#implement-a-generic-repository-and-a-unit-of-work-class)
+
+### CQRS
+* [Command (.NET Junkie)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=91)
+* [Query (.NET Junkie)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=92)
