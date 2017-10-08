@@ -40,6 +40,8 @@ public class CarController : CrudController<Guid, CarModel>
 }
 ```
 
+### Configuration
+
 Below you can find an example how to setup dependency injection in Autofac so that the CRUD controller will work.
 
 ``` csharp
