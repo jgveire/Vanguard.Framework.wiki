@@ -115,3 +115,30 @@ public static class AutofacExtensions
 // Simplified notation for registering CRUD command and query handlers.
 builder.RegisterCrudHandlers<CarModel, Car>();
 ```
+### Mapper
+The CRUD command and query handlers make use of the IMapper interface. You have to create your own implementation of for this interface. Below you can find an example how to implement this interface with AutoMapper.
+
+```csharp
+public class Mapper : IMapper
+{
+    public TDestination Map<TDestination>(object source)
+    {
+        return AutoMapper.Mapper.Map<TDestination>(source);
+    }
+
+    public TDestination Map<TSource, TDestination>(TSource source, TDestination destination)
+    {
+        return AutoMapper.Mapper.Map(source, destination);
+    }
+}
+```
+
+Make sure you have initialized your AutoMapper configuration correctly.
+
+```csharp
+Mapper.Initialize(config =>
+{
+    config.CreateMap<Car, CarModel>();
+    config.CreateMap<CarModel, Car>();
+});
+```
