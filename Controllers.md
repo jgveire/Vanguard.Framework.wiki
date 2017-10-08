@@ -4,7 +4,14 @@ The Vanguard Framework has two base controllers; the ControllerBase and the Crud
 The controller base inherits from the ASP.NET Controller and only add a constructor and properties for the Command Dispatcher and the Query Dispatcher. No other functionality is made available. This base class make it easier to make use of the CQRS design pattern inside your application.
 
 ``` csharp
-Todo example
+public class ExampleController : ControllerBase
+{
+    public ExampleController(ICommandDispatcher commandDispatcher, IQueryDispatcher queryDispatcher)
+        : base(commandDispatcher, queryDispatcher)
+    {
+    }
+}
+
 ```
 
 ### CrudController
