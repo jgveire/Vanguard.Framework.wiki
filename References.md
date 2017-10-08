@@ -14,4 +14,4 @@ A lot of code inside the Vanguard Framework are based on blog posts, Stackoverfl
 * [A better domain events pattern (Jimmy Bogard)](https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern/)
 
 ### Naming convention REST API
-* [Best Practices for Designing a Pragmatic RESTful API (Vinay Sahni)]( http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
+* [Best Practices for Designing a Pragmatic RESTful API (Vinay Sahni)](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
