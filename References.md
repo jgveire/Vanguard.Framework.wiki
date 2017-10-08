@@ -7,8 +7,8 @@ A lot of code inside the Vanguard Framework are based on blog posts, Stackoverfl
 * [Implementing a Generic Repository (Microsoft)](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application#implement-a-generic-repository-and-a-unit-of-work-class)
 
 ### CQRS Pattern
-* [Command (.NET Junkie)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=91)
-* [Query (.NET Junkie)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=92)
+* [Command (Steven van Deursen)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=91)
+* [Query (Steven van Deursen)](https://cuttingedge.it/blogs/steven/pivot/entry.php?id=92)
 
 ### Domain Events
 * [A better domain events pattern (Jimmy Bogard)](https://lostechies.com/jimmybogard/2014/05/13/a-better-domain-events-pattern/)
