@@ -23,4 +23,16 @@ public class CarsController : ControllerBase
 ```
 
 ## CrudController
-The CRUD controller makes it possible to do basic CRUD operations on a table while not exposing your data layer to your service layer. This is done by making use of the CQRS design pattern.
+The CRUD controller makes it possible to do basic CRUD operations on a table while not exposing your data layer to your service layer. This is done by making use of the CQRS design pattern. To implement this functionality you only have too define a controller and inherit it from the CrudController. The rest is done via dependency injection configuration.
+
+``` csharp
+// Setting up the car CRUD controller
+[Route("v1/cars")]
+public class CarController : CrudController<Guid, CarModel>
+{
+    public CarController(ICommandDispatcher commandDispatcher, IQueryDispatcher queryDispatcher)
+        : base(commandDispatcher, queryDispatcher)
+    {
+    }
+}
+```
