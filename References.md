@@ -1,5 +1,8 @@
 A lot of code inside the Vanguard Framework are based on blog posts, Stack Overflow, Microsoft documentation and books. Here you can find a list of references to that information. 
 
+### Web API Authentication
+* [Secure a Web Api in ASP.NET Core (Rui Figueiredo)](http://www.blinkingcaret.com/2017/09/06/secure-web-api-in-asp-net-core/)
+
 ### eBooks
 * [Web Applications with ASP.NET (Microsoft)](https://www.microsoft.com/net/learn/architecture)
 
