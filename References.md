@@ -2,6 +2,7 @@ A lot of code inside the Vanguard Framework are based on blog posts, Stack Overf
 
 ### Web API Authentication
 * [Secure a Web Api in ASP.NET Core (Rui Figueiredo)](http://www.blinkingcaret.com/2017/09/06/secure-web-api-in-asp-net-core/)
+* [ASP.NET Core WebAPI secured using OAuth2 Client Credentials](https://www.codeproject.com/Articles/1185880/ASP-NET-Core-WebAPI-secured-using-OAuth-Client-Cre)
 
 ### eBooks
 * [Web Applications with ASP.NET (Microsoft)](https://www.microsoft.com/net/learn/architecture)
