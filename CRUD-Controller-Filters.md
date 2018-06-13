@@ -1,1 +1,27 @@
-The CRUD controller makes it easy to retrieve data. It also support a wide variaty of options to filter the data. 
+The CRUD controller makes it easy to retrieve data. It also support a wide variaty of options to filter the data. The filter are supplied via the query string. Below you can find all options supported by the CRUD controller.
+
+* Filter
+* Include
+* Order By
+* Page
+* Page Size
+* Select
+* Sort Order
+
+## Filter
+With the filter option it is possible to filter the return items. Currently only the equal expression is supported.
+
+```
+// Integer example
+https://example.com/api/v1/cars?filter=id eq 2465
+```
+
+```
+// String example
+https://example.com/api/v1/cars?filter=licensePlate eq 'IO04246'
+```
+
+```
+// GUID example
+https://example.com/api/v1/cars?filter=id eq 87976CD8-F59A-40FA-8166-89F0A7FEADB2
+```
