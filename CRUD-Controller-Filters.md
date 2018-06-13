@@ -8,6 +8,8 @@ The CRUD controller makes it easy to retrieve data. It also support a wide varia
 * Select
 * Sort Order
 
+> Note that property names are case insensitive for all options; both LicensePlate and licenseplate are valid property names.
+
 ## Filter
 With the filter option it is possible to filter the return items. Currently only the equal expression is supported.
 
@@ -24,4 +26,10 @@ https://example.com/api/v1/cars?filter=licensePlate eq 'IO04246'
 ```
 // GUID example
 https://example.com/api/v1/cars?filter=id eq 87976CD8-F59A-40FA-8166-89F0A7FEADB2
+```
+## Select
+With the select option you can specify which properties should be returned to make JSON calls faster.
+
+```
+https://example.com/api/v1/cars/brands?select=id,name
 ```
