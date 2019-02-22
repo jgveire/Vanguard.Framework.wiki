@@ -22,3 +22,6 @@ A lot of code inside the Vanguard Framework are based on blog posts, Stack Overf
 
 ### Repository Pattern
 * [Implementing a Generic Repository (Microsoft)](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application#implement-a-generic-repository-and-a-unit-of-work-class)
+
+### Security
+* [https://github.com/mganss/HtmlSanitizer]
